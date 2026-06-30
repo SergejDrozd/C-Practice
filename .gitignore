@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+
+# Logs
+*.log
+
+# Cache
+*.cache
+*.db
+*.db-shm
+*.db-wal
+
+# Rider
+.idea/
+
+# Backup
+*.bak
